@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "天ぷら だるきん",
+    "weeklyHours": {
+      "日曜日の営業時間": "18:00-22:00",
+      "月曜日の営業時間": "18:00-22:00",
+      "火曜日の営業時間": "18:00-22:00",
+      "水曜日の営業時間": "18:00-22:00",
+      "木曜日の営業時間": "18:00-22:00",
+      "金曜日の営業時間": "18:00-22:00",
+      "土曜日の営業時間": "18:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=17443011069431487004"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=17443011069431487004",
+    "https://tempuradarukin.com/ja",
+    "https://autoreserve.com/ja/restaurants/jHjwaZFHYcJk2huBzVgk"
+  ],
+  "photoSource": {
+    "folder": "1SyDBCy-694ABB_vwOw3Z-4lg142OniUy",
+    "hero": {
+      "driveId": "1k0oah56KIyxaaXP3UuX7wx9HiFIP3e_9",
+      "title": "IMG_1645.PNG",
+      "width": 1176,
+      "height": 1400
+    },
+    "detail": {
+      "driveId": "1BSPdz1EcGeOWSXZwA_x0G87l0-IZsH5b",
+      "title": "IMG_1643.PNG",
+      "width": 1169,
+      "height": 1400
+    }
+  },
+  "omissions": [
+    "公式ページ内に6席/7席、一回転/18時20時二部制、18〜23LO19等の矛盾。席数・営業時間・支払方法の断定を保留。Googleと店舗確認が必要。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
